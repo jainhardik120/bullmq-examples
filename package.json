@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "bullmq": "^5.7.14",
+    "bullmq": "^5.76.5",
     "ioredis": "^5.4.1"
   }
 }
